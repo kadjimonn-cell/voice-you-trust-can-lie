@@ -31,3 +31,11 @@ AI voice cloning, synthetic identity, deepfake audio, identity verification, fra
 ## License
 
 CC BY 4.0
+
+## Links
+
+LinkedIn Article: https://www.linkedin.com/pulse/voice-you-trust-can-lie-ai-cloning-synthetic-identity-kouatonou--6xhgc/
+
+Medium: https://medium.com/@adjimonkouatonou/the-voice-you-trust-can-lie-ai-voice-cloning-synthetic-identity-and-why-verification-must-98be3824ca39
+
+Academia.edu: https://www.academia.edu/184002474/The_Voice_You_Trust_Can_Lie_AI_Voice_Cloning_Synthetic_Identity_and_Why_Verification_Must_Beat_Recognition
